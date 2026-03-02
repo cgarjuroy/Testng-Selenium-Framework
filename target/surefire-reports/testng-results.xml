@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-27T16:48:09 IST" name="Suite" finished-at="2026-02-27T16:48:25 IST" duration-ms="16560">
+    <groups>
+    </groups>
+    <test started-at="2026-02-27T16:48:09 IST" name="egdetest" finished-at="2026-02-27T16:48:25 IST" duration-ms="16080">
+      <class name="TestCases.TC02_LoginValidation">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestCases.TC02_LoginValidation@2d7275fc]" started-at="2026-02-27T16:48:09 IST" name="setup" finished-at="2026-02-27T16:48:19 IST" duration-ms="10500" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="Login()[pri:0, instance:TestCases.TC02_LoginValidation@2d7275fc]" started-at="2026-02-27T16:48:20 IST" name="Login" finished-at="2026-02-27T16:48:24 IST" duration-ms="4274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.TC02_LoginValidation@2d7275fc]" started-at="2026-02-27T16:48:24 IST" name="teardown" finished-at="2026-02-27T16:48:25 IST" duration-ms="1160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TestCases.TC02_LoginValidation -->
+    </test> <!-- egdetest -->
+    <test started-at="2026-02-27T16:48:09 IST" name="chrometest" finished-at="2026-02-27T16:48:25 IST" duration-ms="16560">
+      <class name="TestCases.TC01_RegisterUser">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:TestCases.TC01_RegisterUser@1a451d4d]" started-at="2026-02-27T16:48:09 IST" name="setup" finished-at="2026-02-27T16:48:20 IST" duration-ms="10701" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="registerAcc()[pri:0, instance:TestCases.TC01_RegisterUser@1a451d4d]" started-at="2026-02-27T16:48:20 IST" name="registerAcc" finished-at="2026-02-27T16:48:25 IST" duration-ms="4998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerAcc -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.TC01_RegisterUser@1a451d4d]" started-at="2026-02-27T16:48:25 IST" name="teardown" finished-at="2026-02-27T16:48:25 IST" duration-ms="791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TestCases.TC01_RegisterUser -->
+    </test> <!-- chrometest -->
+  </suite> <!-- Suite -->
+</testng-results>
